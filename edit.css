@@ -1,0 +1,19 @@
+body  {
+    background-color:#333300;
+   /* background-image:url("pict.png");
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size:(width="50",height="100");
+    opacity:1;*/
+    
+    }
+h1{ 
+   color:#0000FF;
+   font-family:GOUDY STOUT;
+   }
+p,h2 {
+   color:#FFFF00;
+  }
+li{
+    color:#FFFF00;
+   }

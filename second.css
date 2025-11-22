@@ -1,0 +1,15 @@
+body{
+     background-color:#000000;
+     background-image:url("bd.png");
+     background-repeat:no-repeat;
+     background-position:center;
+     }
+h1{
+   color:#ffff00;
+   font-family:GOUDY STOUT;
+   }
+p,h2{
+     color:#ccffcc;
+     }
+
+
